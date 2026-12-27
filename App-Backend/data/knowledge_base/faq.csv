@@ -1,41 +1,51 @@
 faq_id,category,question,answer
 FAQ-001,Shipping,How long does standard delivery take?,Standard delivery takes 3 to 5 business days after dispatch.
-FAQ-002,Shipping,Do you offer express delivery?,Express delivery takes 1 to 2 business days after dispatch where available. Checkout shows eligible options.
-FAQ-003,Shipping,How much does delivery cost?,Delivery fees are calculated at checkout based on your delivery location and shipping option.
-FAQ-004,Shipping,Can I change my delivery address?,"Contact support before dispatch. Once an order has shipped, we cannot change its delivery address."
-FAQ-005,Shipping,Do you ship internationally?,No. This store ships only within India.
-FAQ-006,Shipping,Are weekends counted as business days?,"No. Estimated business days exclude Saturdays, Sundays, and public holidays."
-FAQ-007,Orders,How do I track my order?,Provide your order ID to the chatbot or open the order under My Orders to check its status.
-FAQ-008,Orders,Where can I find my order ID?,You can find your order ID in My Orders or in the order confirmation email.
-FAQ-009,Orders,When can I cancel an order?,You can request cancellation before dispatch. Shipped orders cannot be cancelled.
-FAQ-010,Orders,Can I add an item to an order I already placed?,Items cannot be added to an existing order. Please place a separate order for the additional item.
-FAQ-011,Orders,Why does my order show Processing?,Processing means your order has been accepted and is being prepared for dispatch.
-FAQ-012,Orders,What does Out for delivery mean?,Your parcel is with the local delivery team and is scheduled for delivery on the indicated date.
-FAQ-013,Orders,Where can I download my order invoice?,"Open My Orders, select the delivered order, and choose Download invoice."
-FAQ-014,Orders,Who should I contact if my order is marked delivered but I did not receive it?,"Check your delivery location and with anyone who may have accepted the parcel. If you still cannot find it, contact support with your order ID."
-FAQ-015,Returns,What is the return window?,Eligible items can be returned within 14 calendar days of delivery.
-FAQ-016,Returns,How do I start a return?,"Open My Orders, select the delivered item, and choose Request return if the item is eligible."
-FAQ-017,Returns,Can I return a personalized item?,Personalized items cannot be returned unless they arrive damaged or incorrect.
-FAQ-018,Returns,Is the original packaging required for a return?,Please include original packaging and accessories where available. Contact support if packaging is missing.
-FAQ-019,Returns,Can I return only one item from an order?,Yes. Select only the eligible item you want to return when submitting the request.
-FAQ-020,Returns,How do I prepare an item for a return pickup?,Pack the item securely with any accessories and follow the pickup instructions in My Orders.
-FAQ-021,Refunds,When will my refund arrive after my return is approved?,Refunds are issued within 5 to 7 business days after the return is approved.
-FAQ-022,Refunds,Where will my refund be sent?,"For a prepaid order, the refund goes to the original payment method. For cash on delivery, support will explain the available refund options."
-FAQ-023,Refunds,How can I check my refund status?,"Open the order in My Orders and check the refund section, or contact support with your order ID."
-FAQ-024,Refunds,What should I do if my refund takes longer than expected?,Contact support with your order ID and the date your refund was approved. Do not share card or bank details in chat.
-FAQ-025,Payments,Which payment methods do you accept?,"Checkout supports cards, UPI, and cash on delivery where available."
-FAQ-026,Payments,Why is cash on delivery not available?,Cash on delivery depends on the item and delivery location. Check the available methods at checkout.
-FAQ-027,Payments,What should I do if payment failed but I was charged?,"Check My Orders for a confirmation. If no order appears, contact support with your payment reference. Do not share an OTP, PIN, or full card number."
-FAQ-028,Payments,Can I change my payment method after placing an order?,No. A payment method cannot be changed after an order is placed.
-FAQ-029,Account,Do I need an account to place an order?,You can check out as a guest. Keep your confirmation email so you can find your order ID later.
-FAQ-030,Account,How do I reset my password?,Select Forgot password on the sign-in page and follow the instructions sent to your registered email.
-FAQ-031,Account,How do I update my saved address?,Open Account settings and edit your saved addresses. This does not update an order that has already been placed.
-FAQ-032,Account,How can I find orders I placed as a guest?,Use the order ID from your confirmation email and contact support if you need help locating the order.
-FAQ-033,Products,How do I check if an item is in stock?,Open the product page and select the required variant to see whether it is available.
-FAQ-034,Products,Where can I see product dimensions?,Check the Specifications section of the product page for dimensions.
-FAQ-035,Products,Can I get a notification when an item is back in stock?,Select Notify me on the product page if the option is available.
-FAQ-036,Promotions,Where do I apply a promo code?,Enter the promo code at checkout before placing the order.
-FAQ-037,Promotions,Can I use more than one promo code on one order?,No. Only one promo code can be applied per order.
-FAQ-038,Support,How do I contact a human support agent?,Ask the chatbot to connect you to a human agent or submit a support ticket.
-FAQ-039,Support,What information should I include when reporting a damaged item?,"Include your order ID and a short description. If requested, share photos of the item and packaging through the support form."
-FAQ-040,Support,What should I avoid sharing in support chat?,"Never share passwords, OTPs, PINs, or full payment card numbers in chat."
+FAQ-002,Shipping,How long does express delivery take?,Express delivery takes 1 to 2 business days after dispatch where available.
+FAQ-003,Shipping,How is the delivery charge calculated?,Delivery charges are shown at checkout based on the shipping option and destination.
+FAQ-004,Shipping,Do you deliver across India?,Delivery is available to eligible Indian postal codes shown at checkout.
+FAQ-005,Shipping,Can I change my delivery address?,Contact support before dispatch to request an address change.
+FAQ-006,Shipping,How can I track my parcel?,Use your order number to check the current order status.
+FAQ-007,Shipping,What happens if delivery is delayed?,Check tracking first; contact support if the estimated delivery date has passed.
+FAQ-008,Shipping,Do you deliver on weekends?,Weekend delivery depends on the courier and delivery location.
+FAQ-009,Shipping,Can I select a delivery time?,A specific delivery time cannot be guaranteed.
+FAQ-010,Shipping,Will I receive a dispatch update?,A dispatch update is sent when the order ships.
+FAQ-011,Returns,What is the return window?,Eligible items can be requested for return within 7 days of delivery.
+FAQ-012,Returns,How do I request a return?,Contact support with your order number and reason within 7 days of delivery.
+FAQ-013,Returns,What condition must a returned item be in?,Return items unused with their original packaging and accessories where applicable.
+FAQ-014,Returns,Can I return an opened item?,Opened items are assessed by support according to the product and reason for return.
+FAQ-015,Returns,Can I return a damaged product?,Report damaged products to support within 7 days of delivery for review.
+FAQ-016,Returns,Do I need to keep the packaging?,Keep the original packaging and accessories for an eligible return.
+FAQ-017,Returns,Who approves a return?,A support reviewer checks the request before a return is approved.
+FAQ-018,Returns,Can I return only one item from an order?,Contact support to check whether a particular item is eligible for return.
+FAQ-019,Returns,Can I return an item after 7 days?,Contact support; requests after 7 days are reviewed individually.
+FAQ-020,Returns,How do I report a wrong item?,Contact support with your order number and details of the item received.
+FAQ-021,Refunds,How long does a refund take?,"After approval and processing, refunds generally take 5 to 7 business days."
+FAQ-022,Refunds,Where will my refund be sent?,Approved refunds are normally sent to the original payment method.
+FAQ-023,Refunds,Is a refund automatic after a request?,No. A reviewer must first assess the request and approve a refund.
+FAQ-024,Refunds,Can I track a refund request?,Use the ticket number to track the review status and published reply.
+FAQ-025,Refunds,Can delivery charges be refunded?,A reviewer assesses delivery-charge refunds based on the circumstances.
+FAQ-026,Refunds,What if my refund is delayed?,Contact support with your ticket number if the processing time has passed.
+FAQ-027,Cancellations,Can I cancel before dispatch?,Contact support before dispatch to request cancellation.
+FAQ-028,Cancellations,Can I cancel after dispatch?,"After dispatch, contact support to discuss available options."
+FAQ-029,Cancellations,Is my cancellation guaranteed?,A cancellation is confirmed only after support reviews the order status.
+FAQ-030,Cancellations,How can I request cancellation?,Provide your order number to support and request cancellation.
+FAQ-031,Payments,Which payment methods are accepted?,Available payment methods are displayed at checkout.
+FAQ-032,Payments,What should I do if payment fails?,Check your payment method and retry; contact support if the issue continues.
+FAQ-033,Payments,Was my payment successful?,Check your order confirmation or contact support with the order number.
+FAQ-034,Payments,Can I change payment method after ordering?,Payment methods generally cannot be changed after an order is placed.
+FAQ-035,Payments,Will I receive an invoice?,An order invoice is provided with the order confirmation.
+FAQ-036,Account,How do I contact customer support?,Start a support conversation or request a support ticket.
+FAQ-037,Account,How do I track my support ticket?,Use your ticket number to check the status and any published reply.
+FAQ-038,Account,Can support see my conversation?,Authorized reviewers can inspect the conversation linked to a ticket.
+FAQ-039,Account,Can I view my previous orders?,Signed-in customers can view orders associated with their account once that feature is available.
+FAQ-040,Account,How can I report an account problem?,Contact support and describe the problem without sharing your password.
+FAQ-041,Products,What if a product is defective?,Contact support within 7 days of delivery with the order details and issue.
+FAQ-042,Products,Can I request a replacement?,A reviewer can assess whether your issue qualifies for replacement.
+FAQ-043,Products,How do I check product availability?,The product page shows current availability before checkout.
+FAQ-044,Products,Are product colors exactly as shown?,Colors may vary slightly depending on your screen and the product.
+FAQ-045,Products,Where can I find product specifications?,Product specifications are listed on the relevant product page.
+FAQ-046,Support,Can the chatbot approve my refund?,No. A human reviewer assesses and decides refund requests.
+FAQ-047,Support,What if the chatbot cannot answer?,You can request escalation to a human support reviewer.
+FAQ-048,Support,What information should I provide for support?,Provide your order number and a brief description; do not share passwords.
+FAQ-049,Support,Can I add details to an existing ticket?,Contact support with your ticket number and the additional details.
+FAQ-050,Support,What does pending action mean?,A decision has been made but a separate action is still pending.

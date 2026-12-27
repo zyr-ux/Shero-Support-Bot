@@ -1,0 +1,6 @@
+id,name,email,password,role,is_active
+usr_cd126f0c475449f9b6afecbfc54b065d,user1,user1@example.com,user1,customer,true
+usr_d29f46984e664325a050b6445b990b89,user2,user2@example.com,user2,customer,true
+usr_15a813607f394dad9d39e59fdda27886,user3,user3@example.com,user3,customer,true
+usr_ecdffa147e4d4230a9e22aa737171912,admin1,admin1@example.com,admin1,admin,true
+usr_5714c341fd1c4efa9cdcfba3d70011ca,admin2,admin2@example.com,admin2,admin,true

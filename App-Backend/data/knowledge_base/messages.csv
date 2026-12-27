@@ -1,0 +1,41 @@
+id,conversation_id,sender,content,intent,source_type,source_reference,created_at
+msg_97bd4815f8994613b4e88ad1dd532a87,con_cd2edb1e90194eef92b56f33d3bd87e0,customer,I need help with order ORD-0001: Delivery question.,escalation,,,2026-01-01T09:00:00
+msg_a175632a31404f0cb8874c4875dbfefa,con_cd2edb1e90194eef92b56f33d3bd87e0,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_21fda3c7e3d64200ae37808b6f916b57,con_b5741aa3e20748c9b967ea049fa573b0,customer,I need help with order ORD-0004: Replacement request.,escalation,,,2026-01-01T09:00:00
+msg_ceb7f24edc5d45c8a8d665fc97f2e2b4,con_b5741aa3e20748c9b967ea049fa573b0,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_15d920d764324a30a5b0727857dd708b,con_2007283fece34de78d5c814c78aff09a,customer,I need help with order ORD-0007: Refund request.,escalation,,,2026-01-01T09:00:00
+msg_52eadc03d2694b359a40ff2bd9f374ce,con_2007283fece34de78d5c814c78aff09a,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_a2b919b79002429c883f5649ead2cd1c,con_21186fbd28654095a2e4f24be1d74da6,customer,I need help with order ORD-0010: Damaged item.,escalation,,,2026-01-01T09:00:00
+msg_cfc3ff5b9e274b6f93600c7a8f9925eb,con_21186fbd28654095a2e4f24be1d74da6,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_42a238992ecc4c80bfa054088121891e,con_0061bafac1c14cc1b59b773251ba85f6,customer,I need help with order ORD-0013: Delivery question.,escalation,,,2026-01-01T09:00:00
+msg_e76c85e7e73e408a995fb9ddfb6aeb04,con_0061bafac1c14cc1b59b773251ba85f6,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_a66e418307994f5981d3816668469cb7,con_eea2263d1a5b4066bf2cdbb8f9f8aefb,customer,I need help with order ORD-0016: Replacement request.,escalation,,,2026-01-01T09:00:00
+msg_2d2af4aa33d346fd838ecfb8ef27cf15,con_eea2263d1a5b4066bf2cdbb8f9f8aefb,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_8a63b547594f443e9a2d5d53b4d00ee0,con_c3ae9a47ca854967ae00749a77e80d93,customer,I need help with order ORD-0019: Refund request.,escalation,,,2026-01-01T09:00:00
+msg_206f56564b1c4750bef3687f94bd7c5c,con_c3ae9a47ca854967ae00749a77e80d93,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_a4907175f97e451cb0caee8756388b9f,con_cebc3e42c92843b39a8261de5ae0d178,customer,I need help with order ORD-0022: Damaged item.,escalation,,,2026-01-01T09:00:00
+msg_066dc122c6de4f09b437323d462899a4,con_cebc3e42c92843b39a8261de5ae0d178,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_c895dc65a64646ada9a352316c8c8e1a,con_44ce9c15664e49699a6b774f6e10447b,customer,I need help with order ORD-0025: Delivery question.,escalation,,,2026-01-01T09:00:00
+msg_0796ce0fd2f44c8495fb28080ff9b872,con_44ce9c15664e49699a6b774f6e10447b,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_8388216ba3e243ffb5d8fb3e3e68fb9a,con_b831a3b74d91412d81c282fec5eaf30f,customer,I need help with order ORD-0028: Replacement request.,escalation,,,2026-01-01T09:00:00
+msg_8ee338553e0b404582eaa75c7e6a15d1,con_b831a3b74d91412d81c282fec5eaf30f,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_509b1c0fc0124d56904d42e545c87215,con_bfa5bee50954413b8507c34de8f8251d,customer,I need help with order ORD-0031: Refund request.,escalation,,,2026-01-01T09:00:00
+msg_12b7f649a94f4855a58462f3e99f65b4,con_bfa5bee50954413b8507c34de8f8251d,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_685cf8ac2cd64d80b05e523e2f8002bf,con_a94983f4b120447d947ecccd6e35993c,customer,I need help with order ORD-0034: Damaged item.,escalation,,,2026-01-01T09:00:00
+msg_56e273b306f14314b55c283ee21552ff,con_a94983f4b120447d947ecccd6e35993c,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_7ef18dd5de224519834261c07c88c2bb,con_b8f70de23e38433b8cb5a06d479ddd77,customer,I need help with order ORD-0037: Delivery question.,escalation,,,2026-01-01T09:00:00
+msg_e89caec1fb5844f5b917303550284e2a,con_b8f70de23e38433b8cb5a06d479ddd77,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_60323dd1de4e4c2585e122b35f8fac72,con_b8342ccf8ba044c6880569bd496944a9,customer,I need help with order ORD-0040: Replacement request.,escalation,,,2026-01-01T09:00:00
+msg_07c3cb454002484e826552f0a3dd378e,con_b8342ccf8ba044c6880569bd496944a9,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_ab2345b256d6436f9e16f0f39e84ff82,con_37d3f43d17e64b32b1da450ca9234564,customer,I need help with order ORD-0043: Refund request.,escalation,,,2026-01-01T09:00:00
+msg_252cf3ffc6574543843f918f1f508225,con_37d3f43d17e64b32b1da450ca9234564,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_10c7d00f8c644570a4f00310dfb0d7f6,con_6a3b83f60be749998194fd259932faa2,customer,I need help with order ORD-0046: Damaged item.,escalation,,,2026-01-01T09:00:00
+msg_2b51d4bf03454b18939e4675a808718f,con_6a3b83f60be749998194fd259932faa2,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_e9b46e14d35e40c4b67563b951be933f,con_e2c2957fbdfb424bb7715d323bab64d1,customer,I need help with order ORD-0049: Delivery question.,escalation,,,2026-01-01T09:00:00
+msg_0cc5098fc4984dd284626bd433cb09ae,con_e2c2957fbdfb424bb7715d323bab64d1,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_d05a2f02a7014a5b87908f87344a168b,con_e3449f9f21f941ecaec579250639bec9,customer,I need help with order ORD-0052: Replacement request.,escalation,,,2026-01-01T09:00:00
+msg_c7a4597c9477403585d8ab9e46d30231,con_e3449f9f21f941ecaec579250639bec9,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_4b1bade1e7204691a198a998e831f8e5,con_e01c12b42f9c43219fc4315354554721,customer,I need help with order ORD-0055: Refund request.,escalation,,,2026-01-01T09:00:00
+msg_16695a53343c4ef69ac5f74046075f3c,con_e01c12b42f9c43219fc4315354554721,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
+msg_889e31b36a7848ce8f5e12c5d08fc487,con_11a432fdcb1448a88e645ceb978cef94,customer,I need help with order ORD-0058: Damaged item.,escalation,,,2026-01-01T09:00:00
+msg_4890155a23dc4b089f2d9efed459a5ef,con_11a432fdcb1448a88e645ceb978cef94,assistant,I can help create a support ticket for a reviewer.,escalation,,,2026-01-01T09:01:00
