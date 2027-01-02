@@ -1,23 +1,28 @@
 import chromadb
 from collections import defaultdict
 
-from shero_backend.config.settings import CHROMA_DIR, COLLECTION_NAME
+#DEFAULTDICT IS USED TO TRACK, LETS SAY THE NUMBER OF CHUNKS.
+#IN NORMAL DICTIONARY ADD UP OF NUMBER OF CHUNKS, BRFORE THEIR EXISTANCE WOULD RAISE AN ERROR.
+#C=DEFAULTDICT(INT) -- THIS ATRTS THE COUNT FROM 0
 
+from shero_backend.config.settings import CHROMA_DIR, COLLECTION_NAME
+#CHROMA_DIR -- WHERE THE CHROMADB STORES ITS PERSISTENT DATA.
+#COLLECTION NAME -- THE NAME OF YOUR CHROMADB COLLECTION.
 
 def upsert_chunks(chunks, embeddings, index_dir=CHROMA_DIR, *, replace=False):
     """Store FAQ chunks; optionally remove chunks missing from the new CSV."""
     if len(chunks) != len(embeddings):
         raise ValueError("Chunks and embeddings count must match")
 
-    client = chromadb.PersistentClient(path=str(index_dir))
-    collection = client.get_or_create_collection(
+    client = chromadb.PersistentClient(path=str(index_dir))#This creates a client that stores ChromaDB data on disk.
+    collection = client.get_or_create_collection(  #If the collection already exists, open it.If it doesn't exist, create it.
         name=COLLECTION_NAME,
-        embedding_function=None,
-        configuration={"hnsw": {"space": "cosine"}}
+        embedding_function=None,  #chromadb won't be generating the embeddings again, it will just pass the generated embeddings
+        configuration={"hnsw": {"space": "cosine"}} #using cosine similarity to calc the similarity between the texts
     ) #opens the faq collection
 
 
-    counts = defaultdict(int)
+    counts = defaultdict(int)#dictionary is created to track the chunks
     ids, documents, metadatas = [], [], []
     # set up empty list to organize data for chromadb
 
@@ -34,8 +39,8 @@ def upsert_chunks(chunks, embeddings, index_dir=CHROMA_DIR, *, replace=False):
             "answer": chunk["answer"]
         })#adding the original FAQ details
 
-    if replace and not ids:
-        raise ValueError("Cannot replace the FAQ index with an empty dataset")
+    if replace and not ids:  #replace is true and ids id empty list
+        raise ValueError("Cannot replace the FAQ index with an empty dataset")   #This prevents an empty dataset from being used in replacement mode.
     if ids:
         collection.upsert(
             ids=ids,
@@ -45,7 +50,7 @@ def upsert_chunks(chunks, embeddings, index_dir=CHROMA_DIR, *, replace=False):
         )
 
     if replace:
-        old_ids = set(collection.get(include=[])["ids"]) - set(ids)
+        old_ids = set(collection.get(include=[])["ids"]) - set(ids)    #only the currently stored IDs in db - the new db's IDs 
         if old_ids:
             collection.delete(ids=list(old_ids))
 
